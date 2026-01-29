@@ -1,0 +1,5 @@
+menuconfig EXAMPLES_NMPC_DEMO
+	bool "nmpc_demo"
+	default n
+	---help---
+		Enable support for nmpc_demo example module
